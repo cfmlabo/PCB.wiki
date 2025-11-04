@@ -12,6 +12,13 @@
 | P-XLR-001 | XLRパネル基板 | [PCB-Panel-XLR](https://github.com/cfmlabo/PCB-Panel-XLR) | |
 | P-GPIOBOX-001 | GPIOBOX基板(MA-E320) | [PCB-GPIO-BOX](https://github.com/cfmlabo/PCB-GPIO-BOX) | 廃盤 |
 | P-GPIOBOX-002 | GPIOBOX基板(MA-X300) | [PCB-GPIO-BOX_MA-X320](https://github.com/cfmlabo/PCB-GPIO-BOX_MA-X320) | |
+| S-A16L-XH12-20 | OMRON A16L-JWM-3D-2 <br> XHコネクタケーブル 20cm | | [ケーブル一覧](./ケーブル) |
+| C-MIL220-20 | MIL40ピン 20cm | | [ケーブル一覧](./ケーブル) |
+| C-MIL210-20 | MIL20ピン 20cm | | [ケーブル一覧](./ケーブル) |
+| C-XH12-20 | XH-XH 2芯 20cm | | [ケーブル一覧](./ケーブル) |
+| C-DIO-MIL210-20 | CPDIO 10ピン <br> CPDIO 10ピン <br> MIL20ピン 20cm | | [ケーブル一覧](./ケーブル) |
+| C-DSUB-MF-MIL210-20 | DSUB-Male <br> DSUB-Female <br> MIL20ピン 20cm | | [ケーブル一覧](./ケーブル) |
+
 
 ## 在庫管理
 
