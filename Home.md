@@ -12,15 +12,15 @@
 | P-XLR-001 | XLRパネル基板 | [PCB-Panel-XLR](https://github.com/cfmlabo/PCB-Panel-XLR) | |
 | P-GPIOBOX-001 | GPIOBOX基板(MA-E320) | [PCB-GPIO-BOX](https://github.com/cfmlabo/PCB-GPIO-BOX) | 廃盤 |
 | P-GPIOBOX-002 | GPIOBOX基板(MA-X300) | [PCB-GPIO-BOX_MA-X320](https://github.com/cfmlabo/PCB-GPIO-BOX_MA-X320) | |
-| S-A16L-XH12-NO-20 | OMRON A16L-JWM-3D-2 <br> XHコネクタケーブル 20cm <br> ノーマリーオープン | | [ケーブル一覧](./ケーブル) |
-| S-A16L-XH12-NC-20 | OMRON A16L-JWM-3D-2 <br> XHコネクタケーブル 20cm <br> ノーマリークローズド | | [ケーブル一覧](./ケーブル) |
-| C-MIL220-20 | MIL40ピン 20cm | | [ケーブル一覧](./ケーブル) |
-| C-MIL210-20 | MIL20ピン 20cm | | [ケーブル一覧](./ケーブル) |
-| C-XH12-20 | XH-XH 2芯 20cm | | [ケーブル一覧](./ケーブル) |
-| C-DIO-MIL210-20 | CPDIO 10ピン <br> CPDIO 10ピン <br> MIL20ピン 20cm | | [ケーブル一覧](./ケーブル) |
-| C-DSUB-MF-MIL210-40 | DSUB-Male <br> DSUB-Female <br> MIL20ピン 40cm | | [ケーブル一覧](./ケーブル) |
-| C-DSUB-FF-MIL210-40 | DSUB-Female <br> DSUB-Female <br> MIL20ピン 40cm | | [ケーブル一覧](./ケーブル) |
-| C-BJACK-XH12-40 | DCバレルジャック XH 2芯 40cm | | [ケーブル一覧](./ケーブル) |
+| S-A16L-XH12-NO-20 | OMRON A16L-JWM-3D-2 <br> XHコネクタケーブル 20cm <br> ノーマリーオープン | | [ケーブル一覧](./ケーブル#S-AL16L-Xh12-NO-20) |
+| S-A16L-XH12-NC-20 | OMRON A16L-JWM-3D-2 <br> XHコネクタケーブル 20cm <br> ノーマリークローズド | | [ケーブル一覧](./ケーブル#S-AL16L-Xh12-NO-20) |
+| C-MIL220-20 | MIL40ピン 20cm | | [ケーブル一覧](./ケーブル#C-MIL220-20) |
+| C-MIL210-20 | MIL20ピン 20cm | | [ケーブル一覧](./ケーブル#C-MIL210-20) |
+| C-XH12-20 | XH-XH 2芯 20cm | | [ケーブル一覧](./ケーブル#C-XH12-20) |
+| C-DIO-MIL210-20 | CPDIO 10ピン <br> CPDIO 10ピン <br> MIL20ピン 20cm | | [ケーブル一覧](./ケーブル#C-DIO-MIL210-20) |
+| C-DSUB-MF-MIL210-40 | DSUB-Male <br> DSUB-Female <br> MIL20ピン 40cm | | [ケーブル一覧](./ケーブル#C-DSUB-MF-MIL210-40) |
+| C-DSUB-FF-MIL210-40 | DSUB-Female <br> DSUB-Female <br> MIL20ピン 40cm | | [ケーブル一覧](./ケーブル#C-DSUB-FF-MIL210-40) |
+| C-BJACK-XH12-40 | DCバレルジャック XH 2芯 40cm | | [ケーブル一覧](./ケーブル#C-BJACK-XH12-40) |
 
 ## 在庫管理
 
