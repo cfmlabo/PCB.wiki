@@ -18,9 +18,9 @@
 | C-MIL210-20 | MIL20ピン 20cm | | [ケーブル一覧](./ケーブル) |
 | C-XH12-20 | XH-XH 2芯 20cm | | [ケーブル一覧](./ケーブル) |
 | C-DIO-MIL210-20 | CPDIO 10ピン <br> CPDIO 10ピン <br> MIL20ピン 20cm | | [ケーブル一覧](./ケーブル) |
-| C-DSUB-MF-MIL210-20 | DSUB-Male <br> DSUB-Female <br> MIL20ピン 20cm | | [ケーブル一覧](./ケーブル) |
-| C-DSUB-FF-MIL210-20 | DSUB-Female <br> DSUB-Female <br> MIL20ピン 20cm | | [ケーブル一覧](./ケーブル) |
-| C-BJACK-XH12-20 | DCバレルジャック XH 2芯 20cm | | [ケーブル一覧](./ケーブル) |
+| C-DSUB-MF-MIL210-40 | DSUB-Male <br> DSUB-Female <br> MIL20ピン 40cm | | [ケーブル一覧](./ケーブル) |
+| C-DSUB-FF-MIL210-40 | DSUB-Female <br> DSUB-Female <br> MIL20ピン 40cm | | [ケーブル一覧](./ケーブル) |
+| C-BJACK-XH12-40 | DCバレルジャック XH 2芯 40cm | | [ケーブル一覧](./ケーブル) |
 
 ## 在庫管理
 
