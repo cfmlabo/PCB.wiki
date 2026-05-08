@@ -16,7 +16,7 @@
 | S-A16L-XH12-NC-40 | OMRON A16L-JWM-3D-2 <br> XHコネクタケーブル 40cm <br> ノーマリークローズド | | [ケーブル一覧](./ケーブル#S-AL16L-Xh12-NO-40) |
 | C-MIL220-20 | MIL40ピン 20cm | | [ケーブル一覧](./ケーブル#C-MIL220-20) |
 | C-MIL210-20 | MIL20ピン 20cm | | [ケーブル一覧](./ケーブル#C-MIL210-20) |
-| C-XH12-20 | XH-XH 2芯 20cm | | [ケーブル一覧](./ケーブル#C-XH12-20) |
+| C-XH12-25 | XH-XH 2芯 25cm | | [ケーブル一覧](./ケーブル#C-XH12-25) |
 | C-FER-MIL213-200 | フェルール端子 - MIL26ピン 200 cm | | [ケーブル一覧](./ケーブル#C-FER-MIL213-200) |
 | C-DIO-MIL210-20 | CPDIO 10ピン <br> CPDIO 10ピン <br> MIL20ピン 20cm | | [ケーブル一覧](./ケーブル#C-DIO-MIL210-20) |
 | C-DSUB-FM-MIL210-40 | DSUB-Female <br> DSUB-Male <br> MIL20ピン 40cm | | [ケーブル一覧](./ケーブル#C-DSUB-FM-MIL210-40) |
