@@ -19,9 +19,9 @@
 | C-XH12-25 | XH-XH 2芯 25cm | | [ケーブル一覧](./ケーブル#C-XH12-25) |
 | C-FER-MIL213-200 | フェルール端子 - MIL26ピン 200 cm | | [ケーブル一覧](./ケーブル#C-FER-MIL213-200) |
 | C-DIO-MIL210-20 | CPDIO 10ピン <br> CPDIO 10ピン <br> MIL20ピン 20cm | | [ケーブル一覧](./ケーブル#C-DIO-MIL210-20) |
-| C-DSUB-FM-MIL210-40 | DSUB-Female <br> DSUB-Male <br> MIL20ピン 40cm | | [ケーブル一覧](./ケーブル#C-DSUB-FM-MIL210-40) |
-| C-DSUB-MF-MIL210-40 | DSUB-Male <br> DSUB-Female <br> MIL20ピン 40cm | | [ケーブル一覧](./ケーブル#C-DSUB-MF-MIL210-40) |
-| C-DSUB-FF-MIL210-40 | DSUB-Female <br> DSUB-Female <br> MIL20ピン 40cm | | [ケーブル一覧](./ケーブル#C-DSUB-FF-MIL210-40) |
+| C-DSUB-FM-MIL210-40 | DSUB-Female(FDE-9S(05)) <br> DSUB-Male(FDE-9P(05)) <br> MIL20ピン 40cm | | [ケーブル一覧](./ケーブル#C-DSUB-FM-MIL210-40) |
+| C-DSUB-MF-MIL210-40 | DSUB-Male(FDE-9P(05)) <br> DSUB-Female(FDE-9S(05)) <br> MIL20ピン 40cm | | [ケーブル一覧](./ケーブル#C-DSUB-MF-MIL210-40) |
+| C-DSUB-FF-MIL210-40 | DSUB-Female(FDE-9S(05)) <br> DSUB-Female(FDE-9S(05)) <br> MIL20ピン 40cm | | [ケーブル一覧](./ケーブル#C-DSUB-FF-MIL210-40) |
 | C-BJACK-XH12-40 | DCバレルジャック XH 2芯 40cm | | [ケーブル一覧](./ケーブル#C-BJACK-XH12-40) |
 
 ## 在庫管理
