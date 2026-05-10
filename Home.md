@@ -22,7 +22,7 @@
 | C-DSUB-FM-MIL210-40 | DSUB-Female(HIROSE FDE-9S(05)) <br> DSUB-Male(HIROSE FDE-9P(05)) <br> MIL20ピン 40cm | | [ケーブル一覧](./ケーブル#C-DSUB-FM-MIL210-40) |
 | C-DSUB-MF-MIL210-40 | DSUB-Male(HIROSE FDE-9P(05)) <br> DSUB-Female(HIROSE FDE-9S(05)) <br> MIL20ピン 40cm | | [ケーブル一覧](./ケーブル#C-DSUB-MF-MIL210-40) |
 | C-DSUB-FF-MIL210-40 | DSUB-Female(HIROSE FDE-9S(05)) <br> DSUB-Female(HIROSE FDE-9S(05)) <br> MIL20ピン 40cm | | [ケーブル一覧](./ケーブル#C-DSUB-FF-MIL210-40) |
-| C-BJACK-XH12-40 | DCバレルジャック XH(JST XHP-2,JST SXH-001T-P0.6) 2芯 40cm | | [ケーブル一覧](./ケーブル#C-BJACK-XH12-40) |
+| C-BJACK-XH12-40 | DCバレルジャック(マル信 MJ-10H) XH(JST XHP-2,JST SXH-001T-P0.6) 2芯 40cm | | [ケーブル一覧](./ケーブル#C-BJACK-XH12-40) |
 
 ## 在庫管理
 
