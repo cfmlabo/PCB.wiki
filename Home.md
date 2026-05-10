@@ -18,7 +18,7 @@
 | C-MIL210-20 | MIL20ピン 20cm | | [ケーブル一覧](./ケーブル#C-MIL210-20) |
 | C-XH12-25 | XH-XH 2芯 25cm | | [ケーブル一覧](./ケーブル#C-XH12-25) |
 | C-FER-MIL213-200 | フェルール端子 - MIL26ピン 200 cm | | [ケーブル一覧](./ケーブル#C-FER-MIL213-200) |
-| C-DIO-MIL210-20 | CPDIO 10ピン(PhoenixContact 1803659) <br> CPDIO 10ピン(PhoenixContact 1803659) <br> MIL20ピン 20cm | | [ケーブル一覧](./ケーブル#C-DIO-MIL210-20) |
+| C-DIO-MIL210-20 | CPDIO 10ピン(TERM BLOCK PLUG 10POS 3.81MM) <br> CPDIO 10ピン(TERM BLOCK PLUG 10POS 3.81MM) <br> MIL20ピン 20cm | | [ケーブル一覧](./ケーブル#C-DIO-MIL210-20) |
 | C-DSUB-FM-MIL210-40 | DSUB-Female(HIROSE FDE-9S(05)) <br> DSUB-Male(HIROSE FDE-9P(05)) <br> MIL20ピン 40cm | | [ケーブル一覧](./ケーブル#C-DSUB-FM-MIL210-40) |
 | C-DSUB-MF-MIL210-40 | DSUB-Male(HIROSE FDE-9P(05)) <br> DSUB-Female(HIROSE FDE-9S(05)) <br> MIL20ピン 40cm | | [ケーブル一覧](./ケーブル#C-DSUB-MF-MIL210-40) |
 | C-DSUB-FF-MIL210-40 | DSUB-Female(HIROSE FDE-9S(05)) <br> DSUB-Female(HIROSE FDE-9S(05)) <br> MIL20ピン 40cm | | [ケーブル一覧](./ケーブル#C-DSUB-FF-MIL210-40) |
