@@ -14,7 +14,7 @@
 | P-GPIOBOX-002 | GPIOBOX基板(MA-X300) | [PCB-GPIO-BOX_MA-X320](https://github.com/cfmlabo/PCB-GPIO-BOX_MA-X320) | |
 | S-A16L-XH12-NO-40 | OMRON A16L-JWM-5D-2 <br> XH(JST XHP-2,JST SXH-001T-P0.6)コネクタケーブル 40cm <br> ノーマリーオープン | | [ケーブル一覧](./ケーブル#S-AL16L-Xh12-NO-40) |
 | S-A16L-XH12-NC-40 | OMRON A16L-JWM-5D-2 <br> XH(JST XHP-2,JST SXH-001T-P0.6)コネクタケーブル 40cm <br> ノーマリークローズド | | [ケーブル一覧](./ケーブル#S-AL16L-Xh12-NO-40) |
-| C-MIL220-20 | MIL40ピン 20cm | | [ケーブル一覧](./ケーブル#C-MIL220-20) |
+| C-MIL220-18 | MIL40ピン 18cm | | [ケーブル一覧](./ケーブル#C-MIL220-18) |
 | C-MIL210-20 | MIL20ピン 20cm | | [ケーブル一覧](./ケーブル#C-MIL210-20) |
 | C-XH12-25 | XH(JST XHP-2,JST SXH-001T-P0.6)-XH(同左) 2芯 25cm | | [ケーブル一覧](./ケーブル#C-XH12-25) |
 | C-FER-MIL213-200 | フェルール端子(大同端子 FEI0.25-8) - MIL26ピン 200 cm | | [ケーブル一覧](./ケーブル#C-FER-MIL213-200) |
